@@ -1,9 +1,9 @@
-Welcome to the Hyo-Kyung Joe Lee's wiki!
+Welcome!
 
 # About Me
 
-* I was born in Seoul, Korea.
-
-* I'm Catholic, Joe = St. Joseph.
-
+* I'm a Catholic from Catholic family.
+  * St. Joseph is my baptismal name.
+* I'm a Korean American. 
+  * My ancestor ruled the Chosun Dynasty.
 
